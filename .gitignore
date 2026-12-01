@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+dist/
+*.egg-info/
+
+# KiCad writes these beside a board it opens, including in tests
+*.kicad_prl
+fp-info-cache
+*-backups/

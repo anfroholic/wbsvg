@@ -1,0 +1,1034 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!-- Made with wirebond.svg https://github.com/anfroholic/wirebond.svg -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:wb="urn:wbsvg:0.2" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="-300 -500 19000 15600" width="1900" height="1560" wb:version="0.2" wb:units="um" wb:design="wafer.space 1x1 logo die" wb:rev="A" wb:rule-wire-gap="60" wb:rule-edge-clear="40" wb:rule-fid-clear="150" wb:data-sha256="ba990fed9a295940fe209b8e87cfc94ef34f11071aedf82d0251e3d7273fff2d" wb:drawing-sha256="f774b5b38368a1c1744727b42570cee7d5fe8f7ca414a74fee26d856701f1881">
+  <title>Wire bond diagram: wafer.space 1x1 logo die rev A</title>
+  <desc>A wire bond diagram in the wirebond.svg format, v0.2: a true-scale drawing that is also the data. Made with wirebond.svg https://github.com/anfroholic/wirebond.svg</desc>
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/">
+      <rdf:Description rdf:about="">
+        <dc:title>Wire bond diagram: wafer.space 1x1 logo die rev A</dc:title>
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type>wire bond diagram, wirebond.svg v0.2</dc:type>
+        <dc:description>Made with wirebond.svg https://github.com/anfroholic/wirebond.svg</dc:description>
+        <dc:source>https://github.com/anfroholic/wirebond.svg</dc:source>
+        <dc:relation>https://github.com/anfroholic/wirebond.svg/blob/main/SPEC.md</dc:relation>
+        <dc:contributor>wbsvg</dc:contributor>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <style>text{font-family:Helvetica,Arial,sans-serif;fill:#222}.h{font-size:150px;font-weight:bold}.t{font-size:105px}.s{font-size:78px;fill:#555}.sub{fill:#eef3ea;stroke:#9aa;stroke-width:8}.cu{fill:#d9a441}.die{fill:#c9ccd6;stroke:#667;stroke-width:6}.pad{fill:#f7f7fa;stroke:#445;stroke-width:4}.w{fill:none;stroke-linecap:round}.sig{stroke:#b8860b}.pwr{stroke:#c0392b}.gnd{stroke:#2e7d32}.lab{font-size:62px;fill:#333}.zone{fill:#e67e22;fill-opacity:.35;stroke:#e67e22;stroke-width:3}.gd{fill:none;stroke:#222;stroke-width:8}.gdb{fill:#fff;stroke:#222;stroke-width:8}.mark{fill:#7b4fa0}</style>
+  <text x="0" y="-220" class="h">wafer.space 1x1 logo die rev A: top view (1 unit = 1 um, true scale)</text>
+  <g inkscape:groupmode="layer" inkscape:label="substrate">
+    <rect x="0" y="0" width="13000" height="13000" class="sub" wb:kind="outline" wb:name="SUB"/>
+    <rect x="3175" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L1" wb:net="clk_PAD" wb:finish="ENIG">
+      <title>L1 net clk_PAD</title>
+    </rect>
+    <rect x="3575" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L2" wb:net="rst_n_PAD" wb:finish="ENIG">
+      <title>L2 net rst_n_PAD</title>
+    </rect>
+    <rect x="3975" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L3" wb:net="bidir_PAD[0]" wb:finish="ENIG">
+      <title>L3 net bidir_PAD[0]</title>
+    </rect>
+    <rect x="4375" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L4" wb:net="bidir_PAD[1]" wb:finish="ENIG">
+      <title>L4 net bidir_PAD[1]</title>
+    </rect>
+    <rect x="4775" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L5" wb:net="bidir_PAD[2]" wb:finish="ENIG">
+      <title>L5 net bidir_PAD[2]</title>
+    </rect>
+    <rect x="5175" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L6" wb:net="bidir_PAD[3]" wb:finish="ENIG">
+      <title>L6 net bidir_PAD[3]</title>
+    </rect>
+    <rect x="5575" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L7" wb:net="bidir_PAD[4]" wb:finish="ENIG">
+      <title>L7 net bidir_PAD[4]</title>
+    </rect>
+    <rect x="5975" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L8" wb:net="bidir_PAD[5]" wb:finish="ENIG">
+      <title>L8 net bidir_PAD[5]</title>
+    </rect>
+    <rect x="6375" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L9" wb:net="VSS" wb:finish="ENIG">
+      <title>L9 net VSS</title>
+    </rect>
+    <rect x="6775" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L10" wb:net="bidir_PAD[6]" wb:finish="ENIG">
+      <title>L10 net bidir_PAD[6]</title>
+    </rect>
+    <rect x="7175" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L11" wb:net="bidir_PAD[7]" wb:finish="ENIG">
+      <title>L11 net bidir_PAD[7]</title>
+    </rect>
+    <rect x="7575" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L12" wb:net="bidir_PAD[8]" wb:finish="ENIG">
+      <title>L12 net bidir_PAD[8]</title>
+    </rect>
+    <rect x="7975" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L13" wb:net="bidir_PAD[9]" wb:finish="ENIG">
+      <title>L13 net bidir_PAD[9]</title>
+    </rect>
+    <rect x="8375" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L14" wb:net="bidir_PAD[10]" wb:finish="ENIG">
+      <title>L14 net bidir_PAD[10]</title>
+    </rect>
+    <rect x="8775" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L15" wb:net="bidir_PAD[11]" wb:finish="ENIG">
+      <title>L15 net bidir_PAD[11]</title>
+    </rect>
+    <rect x="9175" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L16" wb:net="bidir_PAD[12]" wb:finish="ENIG">
+      <title>L16 net bidir_PAD[12]</title>
+    </rect>
+    <rect x="9575" y="10700" width="250" height="1000" class="cu" wb:kind="land" wb:name="L17" wb:net="bidir_PAD[13]" wb:finish="ENIG">
+      <title>L17 net bidir_PAD[13]</title>
+    </rect>
+    <rect x="10300" y="10175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L18" wb:net="VDD" wb:finish="ENIG">
+      <title>L18 net VDD</title>
+    </rect>
+    <rect x="10300" y="9775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L19" wb:net="VSS" wb:finish="ENIG">
+      <title>L19 net VSS</title>
+    </rect>
+    <rect x="10300" y="9375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L20" wb:net="bidir_PAD[14]" wb:finish="ENIG">
+      <title>L20 net bidir_PAD[14]</title>
+    </rect>
+    <rect x="10300" y="8975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L21" wb:net="bidir_PAD[15]" wb:finish="ENIG">
+      <title>L21 net bidir_PAD[15]</title>
+    </rect>
+    <rect x="10300" y="8575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L22" wb:net="bidir_PAD[16]" wb:finish="ENIG">
+      <title>L22 net bidir_PAD[16]</title>
+    </rect>
+    <rect x="10300" y="8175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L23" wb:net="bidir_PAD[17]" wb:finish="ENIG">
+      <title>L23 net bidir_PAD[17]</title>
+    </rect>
+    <rect x="10300" y="7775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L24" wb:net="bidir_PAD[18]" wb:finish="ENIG">
+      <title>L24 net bidir_PAD[18]</title>
+    </rect>
+    <rect x="10300" y="7375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L25" wb:net="bidir_PAD[19]" wb:finish="ENIG">
+      <title>L25 net bidir_PAD[19]</title>
+    </rect>
+    <rect x="10300" y="6975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L26" wb:net="VDD" wb:finish="ENIG">
+      <title>L26 net VDD</title>
+    </rect>
+    <rect x="10300" y="6575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L27" wb:net="VSS" wb:finish="ENIG">
+      <title>L27 net VSS</title>
+    </rect>
+    <rect x="10300" y="6175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L28" wb:net="bidir_PAD[20]" wb:finish="ENIG">
+      <title>L28 net bidir_PAD[20]</title>
+    </rect>
+    <rect x="10300" y="5775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L29" wb:net="bidir_PAD[21]" wb:finish="ENIG">
+      <title>L29 net bidir_PAD[21]</title>
+    </rect>
+    <rect x="10300" y="5375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L30" wb:net="bidir_PAD[22]" wb:finish="ENIG">
+      <title>L30 net bidir_PAD[22]</title>
+    </rect>
+    <rect x="10300" y="4975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L31" wb:net="bidir_PAD[23]" wb:finish="ENIG">
+      <title>L31 net bidir_PAD[23]</title>
+    </rect>
+    <rect x="10300" y="4575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L32" wb:net="bidir_PAD[24]" wb:finish="ENIG">
+      <title>L32 net bidir_PAD[24]</title>
+    </rect>
+    <rect x="10300" y="4175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L33" wb:net="bidir_PAD[25]" wb:finish="ENIG">
+      <title>L33 net bidir_PAD[25]</title>
+    </rect>
+    <rect x="10300" y="3775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L34" wb:net="VSS" wb:finish="ENIG">
+      <title>L34 net VSS</title>
+    </rect>
+    <rect x="10300" y="3375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L35" wb:net="VDD" wb:finish="ENIG">
+      <title>L35 net VDD</title>
+    </rect>
+    <rect x="10300" y="2975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L36" wb:net="VSS" wb:finish="ENIG">
+      <title>L36 net VSS</title>
+    </rect>
+    <rect x="10300" y="2575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L37" wb:net="VDD" wb:finish="ENIG">
+      <title>L37 net VDD</title>
+    </rect>
+    <rect x="9575" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L38" wb:net="bidir_PAD[26]" wb:finish="ENIG">
+      <title>L38 net bidir_PAD[26]</title>
+    </rect>
+    <rect x="9175" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L39" wb:net="bidir_PAD[27]" wb:finish="ENIG">
+      <title>L39 net bidir_PAD[27]</title>
+    </rect>
+    <rect x="8775" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L40" wb:net="bidir_PAD[28]" wb:finish="ENIG">
+      <title>L40 net bidir_PAD[28]</title>
+    </rect>
+    <rect x="8375" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L41" wb:net="bidir_PAD[29]" wb:finish="ENIG">
+      <title>L41 net bidir_PAD[29]</title>
+    </rect>
+    <rect x="7975" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L42" wb:net="bidir_PAD[30]" wb:finish="ENIG">
+      <title>L42 net bidir_PAD[30]</title>
+    </rect>
+    <rect x="7575" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L43" wb:net="bidir_PAD[31]" wb:finish="ENIG">
+      <title>L43 net bidir_PAD[31]</title>
+    </rect>
+    <rect x="7175" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L44" wb:net="bidir_PAD[32]" wb:finish="ENIG">
+      <title>L44 net bidir_PAD[32]</title>
+    </rect>
+    <rect x="6775" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L45" wb:net="bidir_PAD[33]" wb:finish="ENIG">
+      <title>L45 net bidir_PAD[33]</title>
+    </rect>
+    <rect x="6375" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L46" wb:net="VSS" wb:finish="ENIG">
+      <title>L46 net VSS</title>
+    </rect>
+    <rect x="5975" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L47" wb:net="bidir_PAD[34]" wb:finish="ENIG">
+      <title>L47 net bidir_PAD[34]</title>
+    </rect>
+    <rect x="5575" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L48" wb:net="bidir_PAD[35]" wb:finish="ENIG">
+      <title>L48 net bidir_PAD[35]</title>
+    </rect>
+    <rect x="5175" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L49" wb:net="bidir_PAD[36]" wb:finish="ENIG">
+      <title>L49 net bidir_PAD[36]</title>
+    </rect>
+    <rect x="4775" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L50" wb:net="bidir_PAD[37]" wb:finish="ENIG">
+      <title>L50 net bidir_PAD[37]</title>
+    </rect>
+    <rect x="4375" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L51" wb:net="bidir_PAD[38]" wb:finish="ENIG">
+      <title>L51 net bidir_PAD[38]</title>
+    </rect>
+    <rect x="3975" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L52" wb:net="bidir_PAD[39]" wb:finish="ENIG">
+      <title>L52 net bidir_PAD[39]</title>
+    </rect>
+    <rect x="3575" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L53" wb:net="analog_PAD[0]" wb:finish="ENIG">
+      <title>L53 net analog_PAD[0]</title>
+    </rect>
+    <rect x="3175" y="1300" width="250" height="1000" class="cu" wb:kind="land" wb:name="L54" wb:net="analog_PAD[1]" wb:finish="ENIG">
+      <title>L54 net analog_PAD[1]</title>
+    </rect>
+    <rect x="1700" y="2575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L55" wb:net="input_PAD[0]" wb:finish="ENIG">
+      <title>L55 net input_PAD[0]</title>
+    </rect>
+    <rect x="1700" y="2975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L56" wb:net="input_PAD[1]" wb:finish="ENIG">
+      <title>L56 net input_PAD[1]</title>
+    </rect>
+    <rect x="1700" y="3375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L57" wb:net="VSS" wb:finish="ENIG">
+      <title>L57 net VSS</title>
+    </rect>
+    <rect x="1700" y="3775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L58" wb:net="VDD" wb:finish="ENIG">
+      <title>L58 net VDD</title>
+    </rect>
+    <rect x="1700" y="4175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L59" wb:net="input_PAD[2]" wb:finish="ENIG">
+      <title>L59 net input_PAD[2]</title>
+    </rect>
+    <rect x="1700" y="4575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L60" wb:net="input_PAD[3]" wb:finish="ENIG">
+      <title>L60 net input_PAD[3]</title>
+    </rect>
+    <rect x="1700" y="4975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L61" wb:net="input_PAD[4]" wb:finish="ENIG">
+      <title>L61 net input_PAD[4]</title>
+    </rect>
+    <rect x="1700" y="5375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L62" wb:net="input_PAD[5]" wb:finish="ENIG">
+      <title>L62 net input_PAD[5]</title>
+    </rect>
+    <rect x="1700" y="5775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L63" wb:net="VSS" wb:finish="ENIG">
+      <title>L63 net VSS</title>
+    </rect>
+    <rect x="1700" y="6175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L64" wb:net="VDD" wb:finish="ENIG">
+      <title>L64 net VDD</title>
+    </rect>
+    <rect x="1700" y="6575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L65" wb:net="input_PAD[6]" wb:finish="ENIG">
+      <title>L65 net input_PAD[6]</title>
+    </rect>
+    <rect x="1700" y="6975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L66" wb:net="input_PAD[7]" wb:finish="ENIG">
+      <title>L66 net input_PAD[7]</title>
+    </rect>
+    <rect x="1700" y="7375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L67" wb:net="input_PAD[8]" wb:finish="ENIG">
+      <title>L67 net input_PAD[8]</title>
+    </rect>
+    <rect x="1700" y="7775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L68" wb:net="input_PAD[9]" wb:finish="ENIG">
+      <title>L68 net input_PAD[9]</title>
+    </rect>
+    <rect x="1700" y="8175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L69" wb:net="input_PAD[10]" wb:finish="ENIG">
+      <title>L69 net input_PAD[10]</title>
+    </rect>
+    <rect x="1700" y="8575" width="1000" height="250" class="cu" wb:kind="land" wb:name="L70" wb:net="input_PAD[11]" wb:finish="ENIG">
+      <title>L70 net input_PAD[11]</title>
+    </rect>
+    <rect x="1700" y="8975" width="1000" height="250" class="cu" wb:kind="land" wb:name="L71" wb:net="VSS" wb:finish="ENIG">
+      <title>L71 net VSS</title>
+    </rect>
+    <rect x="1700" y="9375" width="1000" height="250" class="cu" wb:kind="land" wb:name="L72" wb:net="VDD" wb:finish="ENIG">
+      <title>L72 net VDD</title>
+    </rect>
+    <rect x="1700" y="9775" width="1000" height="250" class="cu" wb:kind="land" wb:name="L73" wb:net="VSS" wb:finish="ENIG">
+      <title>L73 net VSS</title>
+    </rect>
+    <rect x="1700" y="10175" width="1000" height="250" class="cu" wb:kind="land" wb:name="L74" wb:net="VDD" wb:finish="ENIG">
+      <title>L74 net VDD</title>
+    </rect>
+    <circle cx="900" cy="12100" r="250" class="cu" wb:kind="fiducial" wb:name="F1" wb:role="align" wb:datum="B">
+      <title>F1 fiducial, align: a machine may fit to it, datum B</title>
+    </circle>
+    <circle cx="12100" cy="900" r="250" class="cu" wb:kind="fiducial" wb:name="F2" wb:role="align" wb:datum="C">
+      <title>F2 fiducial, align: a machine may fit to it, datum C</title>
+    </circle>
+    <circle cx="1700" cy="11300" r="150" class="cu" wb:kind="fiducial" wb:name="P1" wb:role="orient">
+      <title>P1 fiducial, orient: a mark for people</title>
+    </circle>
+  </g>
+  <g transform="translate(4534 9061) scale(1 -1)" wb:kind="die" wb:name="U1" wb:gds-cell="chip_top" wb:pad-layer="37/0" inkscape:groupmode="layer" inkscape:label="die">
+    <rect x="0" y="0" width="3932" height="5122" class="die" wb:kind="outline"/>
+    <g transform="scale(1 -1)">
+      <title>U1 artwork</title>
+      <image x="0" y="-5122" width="3932" height="5122" preserveAspectRatio="none" href="data:image/png;base64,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4eOi2771vsxT48W3tz9s3wae8b74+UHUmztv3ZVfnD//MNnsXL/+uHr9wgx7sSyLT//z061dOe/88B33XU821q8hjaxfPyusHfdhP97O9fl/P2nXJ61f72rX7tWENHmP5gv3YadIyo+T6mq7rE8bh7//FIaf2a6Blxr24wz7N692PFQzVZlfxuJn1vWurWabz1vE32+fb/anf/hx/ur9ZPX8l8304/z64w+Fj3+Uya93vnSymq/vU+PFX+fpI89ukw/jffH9+mP48fg0t83EW3f9F+cf/nqrVB7n19Xbpw374wx7x0lnRZn9ZV17fn3uqWbm13DM/vCXZtgfJ9a7qrpcZXJjqxmkd5vOPj0cYI+prWaQ/m06e2E0XPMRH6s97fq/3z2/vn+/efj63fTV818m7398Pr+e73zp9NXDq9vUePHdxwdxz9eP45jJ/TrjffH7HevX3rorvzh//mH3/Pq3exr2oedh59z59d77rnc8ScT8GmrPr2fV0fdh71N7/Xrzas/s+mbpk4IGVG/27BJ/XyvSqlXX7/ftDNd6oRlv9+0Sf9VWXe9t10Bavq2rVsOeNtGugbR9W9erdupau4aeNOyp+66hp/dhp4H1671bzT4uWN0sdt1//ad/OHD/dY3zwzOvcX54bv/ai711nX5x/uGvd91//fHm6+1FsIObznLm+vXeneHHbnW1fg3HFM2z0ji4SzxnrV/vb9dvfUrQoJ/eHPs87PPn1+/37Qz/b30O0Kj/ed8u8VdN17WtZpDebDqbnrt2/Rc+BWjY35y7hj09t12bXcPFZtjHNuzpme3a7BouN8M+tmHfHNmu1y/Prm/e7DrfzPp1rF978Y716zy7//qnt1/MsN/uXsN+n3lz69dNr11bvybWr9POGvbR69fWrqFXa9jTs041M7uGC69hb5qq6/3t2to15LJr2Ec17Ok5W82sXUMuvIZ91Kaz6WmP+DC7hivNsNfrRup6rV1Dhxr2pon166PC8I8LYP+99Wvr11586vr1b7ceYvnTGfdhv7x+vXft+oszw788rz/WryH116+fVdHes8QPr2EftX69mR8Rhr9y7hmkiXPM3uflSPzlUps2sTP842/jKdiQc59ov5k3sUt8enIYvt2ugTR0SuELDfvFSHzaQBhuAA4ND8dzXiQ+bSAM166hlYZ98i7x6fk7w7VraKlhn7pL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"/>
+    </g>
+    <rect x="496" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="1" wb:net="clk_PAD">
+      <title>U1 pad 1 net clk_PAD</title>
+    </rect>
+    <rect x="676" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="2" wb:net="rst_n_PAD">
+      <title>U1 pad 2 net rst_n_PAD</title>
+    </rect>
+    <rect x="856" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="3" wb:net="bidir_PAD[0]">
+      <title>U1 pad 3 net bidir_PAD[0]</title>
+    </rect>
+    <rect x="1036" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="4" wb:net="bidir_PAD[1]">
+      <title>U1 pad 4 net bidir_PAD[1]</title>
+    </rect>
+    <rect x="1216" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="5" wb:net="bidir_PAD[2]">
+      <title>U1 pad 5 net bidir_PAD[2]</title>
+    </rect>
+    <rect x="1396" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="6" wb:net="bidir_PAD[3]">
+      <title>U1 pad 6 net bidir_PAD[3]</title>
+    </rect>
+    <rect x="1576" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="7" wb:net="bidir_PAD[4]">
+      <title>U1 pad 7 net bidir_PAD[4]</title>
+    </rect>
+    <rect x="1756" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="8" wb:net="bidir_PAD[5]">
+      <title>U1 pad 8 net bidir_PAD[5]</title>
+    </rect>
+    <rect x="1936" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="9" wb:net="VSS">
+      <title>U1 pad 9 net VSS</title>
+    </rect>
+    <rect x="2116" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="10" wb:net="bidir_PAD[6]">
+      <title>U1 pad 10 net bidir_PAD[6]</title>
+    </rect>
+    <rect x="2296" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="11" wb:net="bidir_PAD[7]">
+      <title>U1 pad 11 net bidir_PAD[7]</title>
+    </rect>
+    <rect x="2476" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="12" wb:net="bidir_PAD[8]">
+      <title>U1 pad 12 net bidir_PAD[8]</title>
+    </rect>
+    <rect x="2656" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="13" wb:net="bidir_PAD[9]">
+      <title>U1 pad 13 net bidir_PAD[9]</title>
+    </rect>
+    <rect x="2836" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="14" wb:net="bidir_PAD[10]">
+      <title>U1 pad 14 net bidir_PAD[10]</title>
+    </rect>
+    <rect x="3016" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="15" wb:net="bidir_PAD[11]">
+      <title>U1 pad 15 net bidir_PAD[11]</title>
+    </rect>
+    <rect x="3196" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="16" wb:net="bidir_PAD[12]">
+      <title>U1 pad 16 net bidir_PAD[12]</title>
+    </rect>
+    <rect x="3376" y="28" width="60" height="60" class="pad" wb:kind="pad" wb:name="17" wb:net="bidir_PAD[13]">
+      <title>U1 pad 17 net bidir_PAD[13]</title>
+    </rect>
+    <rect x="3844" y="526.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="18" wb:net="VDD">
+      <title>U1 pad 18 net VDD</title>
+    </rect>
+    <rect x="3844" y="737.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="19" wb:net="VSS">
+      <title>U1 pad 19 net VSS</title>
+    </rect>
+    <rect x="3844" y="948.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="20" wb:net="bidir_PAD[14]">
+      <title>U1 pad 20 net bidir_PAD[14]</title>
+    </rect>
+    <rect x="3844" y="1159.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="21" wb:net="bidir_PAD[15]">
+      <title>U1 pad 21 net bidir_PAD[15]</title>
+    </rect>
+    <rect x="3844" y="1370.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="22" wb:net="bidir_PAD[16]">
+      <title>U1 pad 22 net bidir_PAD[16]</title>
+    </rect>
+    <rect x="3844" y="1581.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="23" wb:net="bidir_PAD[17]">
+      <title>U1 pad 23 net bidir_PAD[17]</title>
+    </rect>
+    <rect x="3844" y="1792.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="24" wb:net="bidir_PAD[18]">
+      <title>U1 pad 24 net bidir_PAD[18]</title>
+    </rect>
+    <rect x="3844" y="2003.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="25" wb:net="bidir_PAD[19]">
+      <title>U1 pad 25 net bidir_PAD[19]</title>
+    </rect>
+    <rect x="3844" y="2214.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="26" wb:net="VDD">
+      <title>U1 pad 26 net VDD</title>
+    </rect>
+    <rect x="3844" y="2425.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="27" wb:net="VSS">
+      <title>U1 pad 27 net VSS</title>
+    </rect>
+    <rect x="3844" y="2636.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="28" wb:net="bidir_PAD[20]">
+      <title>U1 pad 28 net bidir_PAD[20]</title>
+    </rect>
+    <rect x="3844" y="2847.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="29" wb:net="bidir_PAD[21]">
+      <title>U1 pad 29 net bidir_PAD[21]</title>
+    </rect>
+    <rect x="3844" y="3058.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="30" wb:net="bidir_PAD[22]">
+      <title>U1 pad 30 net bidir_PAD[22]</title>
+    </rect>
+    <rect x="3844" y="3269.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="31" wb:net="bidir_PAD[23]">
+      <title>U1 pad 31 net bidir_PAD[23]</title>
+    </rect>
+    <rect x="3844" y="3480.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="32" wb:net="bidir_PAD[24]">
+      <title>U1 pad 32 net bidir_PAD[24]</title>
+    </rect>
+    <rect x="3844" y="3691.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="33" wb:net="bidir_PAD[25]">
+      <title>U1 pad 33 net bidir_PAD[25]</title>
+    </rect>
+    <rect x="3844" y="3902.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="34" wb:net="VSS">
+      <title>U1 pad 34 net VSS</title>
+    </rect>
+    <rect x="3844" y="4113.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="35" wb:net="VDD">
+      <title>U1 pad 35 net VDD</title>
+    </rect>
+    <rect x="3844" y="4324.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="36" wb:net="VSS">
+      <title>U1 pad 36 net VSS</title>
+    </rect>
+    <rect x="3844" y="4535.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="37" wb:net="VDD">
+      <title>U1 pad 37 net VDD</title>
+    </rect>
+    <rect x="3376" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="38" wb:net="bidir_PAD[26]">
+      <title>U1 pad 38 net bidir_PAD[26]</title>
+    </rect>
+    <rect x="3196" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="39" wb:net="bidir_PAD[27]">
+      <title>U1 pad 39 net bidir_PAD[27]</title>
+    </rect>
+    <rect x="3016" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="40" wb:net="bidir_PAD[28]">
+      <title>U1 pad 40 net bidir_PAD[28]</title>
+    </rect>
+    <rect x="2836" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="41" wb:net="bidir_PAD[29]">
+      <title>U1 pad 41 net bidir_PAD[29]</title>
+    </rect>
+    <rect x="2656" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="42" wb:net="bidir_PAD[30]">
+      <title>U1 pad 42 net bidir_PAD[30]</title>
+    </rect>
+    <rect x="2476" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="43" wb:net="bidir_PAD[31]">
+      <title>U1 pad 43 net bidir_PAD[31]</title>
+    </rect>
+    <rect x="2296" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="44" wb:net="bidir_PAD[32]">
+      <title>U1 pad 44 net bidir_PAD[32]</title>
+    </rect>
+    <rect x="2116" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="45" wb:net="bidir_PAD[33]">
+      <title>U1 pad 45 net bidir_PAD[33]</title>
+    </rect>
+    <rect x="1936" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="46" wb:net="VSS">
+      <title>U1 pad 46 net VSS</title>
+    </rect>
+    <rect x="1756" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="47" wb:net="bidir_PAD[34]">
+      <title>U1 pad 47 net bidir_PAD[34]</title>
+    </rect>
+    <rect x="1576" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="48" wb:net="bidir_PAD[35]">
+      <title>U1 pad 48 net bidir_PAD[35]</title>
+    </rect>
+    <rect x="1396" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="49" wb:net="bidir_PAD[36]">
+      <title>U1 pad 49 net bidir_PAD[36]</title>
+    </rect>
+    <rect x="1216" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="50" wb:net="bidir_PAD[37]">
+      <title>U1 pad 50 net bidir_PAD[37]</title>
+    </rect>
+    <rect x="1036" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="51" wb:net="bidir_PAD[38]">
+      <title>U1 pad 51 net bidir_PAD[38]</title>
+    </rect>
+    <rect x="856" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="52" wb:net="bidir_PAD[39]">
+      <title>U1 pad 52 net bidir_PAD[39]</title>
+    </rect>
+    <rect x="676" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="53" wb:net="analog_PAD[0]">
+      <title>U1 pad 53 net analog_PAD[0]</title>
+    </rect>
+    <rect x="496" y="5034" width="60" height="60" class="pad" wb:kind="pad" wb:name="54" wb:net="analog_PAD[1]">
+      <title>U1 pad 54 net analog_PAD[1]</title>
+    </rect>
+    <rect x="28" y="4535.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="55" wb:net="input_PAD[0]">
+      <title>U1 pad 55 net input_PAD[0]</title>
+    </rect>
+    <rect x="28" y="4324.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="56" wb:net="input_PAD[1]">
+      <title>U1 pad 56 net input_PAD[1]</title>
+    </rect>
+    <rect x="28" y="4113.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="57" wb:net="VSS">
+      <title>U1 pad 57 net VSS</title>
+    </rect>
+    <rect x="28" y="3902.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="58" wb:net="VDD">
+      <title>U1 pad 58 net VDD</title>
+    </rect>
+    <rect x="28" y="3691.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="59" wb:net="input_PAD[2]">
+      <title>U1 pad 59 net input_PAD[2]</title>
+    </rect>
+    <rect x="28" y="3480.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="60" wb:net="input_PAD[3]">
+      <title>U1 pad 60 net input_PAD[3]</title>
+    </rect>
+    <rect x="28" y="3269.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="61" wb:net="input_PAD[4]">
+      <title>U1 pad 61 net input_PAD[4]</title>
+    </rect>
+    <rect x="28" y="3058.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="62" wb:net="input_PAD[5]">
+      <title>U1 pad 62 net input_PAD[5]</title>
+    </rect>
+    <rect x="28" y="2847.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="63" wb:net="VSS">
+      <title>U1 pad 63 net VSS</title>
+    </rect>
+    <rect x="28" y="2636.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="64" wb:net="VDD">
+      <title>U1 pad 64 net VDD</title>
+    </rect>
+    <rect x="28" y="2425.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="65" wb:net="input_PAD[6]">
+      <title>U1 pad 65 net input_PAD[6]</title>
+    </rect>
+    <rect x="28" y="2214.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="66" wb:net="input_PAD[7]">
+      <title>U1 pad 66 net input_PAD[7]</title>
+    </rect>
+    <rect x="28" y="2003.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="67" wb:net="input_PAD[8]">
+      <title>U1 pad 67 net input_PAD[8]</title>
+    </rect>
+    <rect x="28" y="1792.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="68" wb:net="input_PAD[9]">
+      <title>U1 pad 68 net input_PAD[9]</title>
+    </rect>
+    <rect x="28" y="1581.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="69" wb:net="input_PAD[10]">
+      <title>U1 pad 69 net input_PAD[10]</title>
+    </rect>
+    <rect x="28" y="1370.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="70" wb:net="input_PAD[11]">
+      <title>U1 pad 70 net input_PAD[11]</title>
+    </rect>
+    <rect x="28" y="1159.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="71" wb:net="VSS">
+      <title>U1 pad 71 net VSS</title>
+    </rect>
+    <rect x="28" y="948.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="72" wb:net="VDD">
+      <title>U1 pad 72 net VDD</title>
+    </rect>
+    <rect x="28" y="737.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="73" wb:net="VSS">
+      <title>U1 pad 73 net VSS</title>
+    </rect>
+    <rect x="28" y="526.5" width="60" height="60" class="pad" wb:kind="pad" wb:name="74" wb:net="VDD">
+      <title>U1 pad 74 net VDD</title>
+    </rect>
+    <rect x="3763.5" y="4967.75" width="141.75" height="116.25" class="mark" wb:kind="fiducial" wb:name="LOGO" wb:role="align">
+      <title>LOGO fiducial, align: a machine may fit to it</title>
+    </rect>
+    <rect x="26" y="26" width="142.8" height="142.8" class="mark" wb:kind="fiducial" wb:name="QR" wb:role="align">
+      <title>QR fiducial, align: a machine may fit to it</title>
+    </rect>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="wires">
+    <line x1="5060" y1="9003" x2="3300" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W01" wb:from="U1.1" wb:to="L1" wb:profile="STD20" wb:seq="1" wb:tier="1" wb:net="clk_PAD">
+      <title>W01 clk_PAD: U1.1 to L1, Au 20 um, STD20, seq 1, tier 1</title>
+    </line>
+    <line x1="5240" y1="9003" x2="3700" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W02" wb:from="U1.2" wb:to="L2" wb:profile="STD20" wb:seq="2" wb:tier="1" wb:net="rst_n_PAD">
+      <title>W02 rst_n_PAD: U1.2 to L2, Au 20 um, STD20, seq 2, tier 1</title>
+    </line>
+    <line x1="5420" y1="9003" x2="4100" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W03" wb:from="U1.3" wb:to="L3" wb:profile="STD20" wb:seq="3" wb:tier="1" wb:net="bidir_PAD[0]">
+      <title>W03 bidir_PAD[0]: U1.3 to L3, Au 20 um, STD20, seq 3, tier 1</title>
+    </line>
+    <line x1="5600" y1="9003" x2="4500" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W04" wb:from="U1.4" wb:to="L4" wb:profile="STD20" wb:seq="4" wb:tier="1" wb:net="bidir_PAD[1]">
+      <title>W04 bidir_PAD[1]: U1.4 to L4, Au 20 um, STD20, seq 4, tier 1</title>
+    </line>
+    <line x1="5780" y1="9003" x2="4900" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W05" wb:from="U1.5" wb:to="L5" wb:profile="STD20" wb:seq="5" wb:tier="1" wb:net="bidir_PAD[2]">
+      <title>W05 bidir_PAD[2]: U1.5 to L5, Au 20 um, STD20, seq 5, tier 1</title>
+    </line>
+    <line x1="5960" y1="9003" x2="5300" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W06" wb:from="U1.6" wb:to="L6" wb:profile="STD20" wb:seq="6" wb:tier="1" wb:net="bidir_PAD[3]">
+      <title>W06 bidir_PAD[3]: U1.6 to L6, Au 20 um, STD20, seq 6, tier 1</title>
+    </line>
+    <line x1="6140" y1="9003" x2="5700" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W07" wb:from="U1.7" wb:to="L7" wb:profile="STD20" wb:seq="7" wb:tier="1" wb:net="bidir_PAD[4]">
+      <title>W07 bidir_PAD[4]: U1.7 to L7, Au 20 um, STD20, seq 7, tier 1</title>
+    </line>
+    <line x1="6320" y1="9003" x2="6100" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W08" wb:from="U1.8" wb:to="L8" wb:profile="STD20" wb:seq="8" wb:tier="1" wb:net="bidir_PAD[5]">
+      <title>W08 bidir_PAD[5]: U1.8 to L8, Au 20 um, STD20, seq 8, tier 1</title>
+    </line>
+    <line x1="6500" y1="9003" x2="6500" y2="11000" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W09" wb:from="U1.9" wb:to="L9" wb:profile="PWR20" wb:seq="9" wb:tier="1" wb:net="VSS">
+      <title>W09 VSS: U1.9 to L9, Au 20 um, PWR20, seq 9, tier 1</title>
+    </line>
+    <line x1="6680" y1="9003" x2="6900" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W10" wb:from="U1.10" wb:to="L10" wb:profile="STD20" wb:seq="10" wb:tier="1" wb:net="bidir_PAD[6]">
+      <title>W10 bidir_PAD[6]: U1.10 to L10, Au 20 um, STD20, seq 10, tier 1</title>
+    </line>
+    <line x1="6860" y1="9003" x2="7300" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W11" wb:from="U1.11" wb:to="L11" wb:profile="STD20" wb:seq="11" wb:tier="1" wb:net="bidir_PAD[7]">
+      <title>W11 bidir_PAD[7]: U1.11 to L11, Au 20 um, STD20, seq 11, tier 1</title>
+    </line>
+    <line x1="7040" y1="9003" x2="7700" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W12" wb:from="U1.12" wb:to="L12" wb:profile="STD20" wb:seq="12" wb:tier="1" wb:net="bidir_PAD[8]">
+      <title>W12 bidir_PAD[8]: U1.12 to L12, Au 20 um, STD20, seq 12, tier 1</title>
+    </line>
+    <line x1="7220" y1="9003" x2="8100" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W13" wb:from="U1.13" wb:to="L13" wb:profile="STD20" wb:seq="13" wb:tier="1" wb:net="bidir_PAD[9]">
+      <title>W13 bidir_PAD[9]: U1.13 to L13, Au 20 um, STD20, seq 13, tier 1</title>
+    </line>
+    <line x1="7400" y1="9003" x2="8500" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W14" wb:from="U1.14" wb:to="L14" wb:profile="STD20" wb:seq="14" wb:tier="1" wb:net="bidir_PAD[10]">
+      <title>W14 bidir_PAD[10]: U1.14 to L14, Au 20 um, STD20, seq 14, tier 1</title>
+    </line>
+    <line x1="7580" y1="9003" x2="8900" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W15" wb:from="U1.15" wb:to="L15" wb:profile="STD20" wb:seq="15" wb:tier="1" wb:net="bidir_PAD[11]">
+      <title>W15 bidir_PAD[11]: U1.15 to L15, Au 20 um, STD20, seq 15, tier 1</title>
+    </line>
+    <line x1="7760" y1="9003" x2="9300" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W16" wb:from="U1.16" wb:to="L16" wb:profile="STD20" wb:seq="16" wb:tier="1" wb:net="bidir_PAD[12]">
+      <title>W16 bidir_PAD[12]: U1.16 to L16, Au 20 um, STD20, seq 16, tier 1</title>
+    </line>
+    <line x1="7940" y1="9003" x2="9700" y2="11000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W17" wb:from="U1.17" wb:to="L17" wb:profile="STD20" wb:seq="17" wb:tier="1" wb:net="bidir_PAD[13]">
+      <title>W17 bidir_PAD[13]: U1.17 to L17, Au 20 um, STD20, seq 17, tier 1</title>
+    </line>
+    <line x1="8408" y1="8504.5" x2="10600" y2="10300" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W18" wb:from="U1.18" wb:to="L18" wb:profile="PWR20" wb:seq="18" wb:tier="1" wb:net="VDD">
+      <title>W18 VDD: U1.18 to L18, Au 20 um, PWR20, seq 18, tier 1</title>
+    </line>
+    <line x1="8408" y1="8293.5" x2="10600" y2="9900" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W19" wb:from="U1.19" wb:to="L19" wb:profile="PWR20" wb:seq="19" wb:tier="1" wb:net="VSS">
+      <title>W19 VSS: U1.19 to L19, Au 20 um, PWR20, seq 19, tier 1</title>
+    </line>
+    <line x1="8408" y1="8082.5" x2="10600" y2="9500" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W20" wb:from="U1.20" wb:to="L20" wb:profile="STD20" wb:seq="20" wb:tier="1" wb:net="bidir_PAD[14]">
+      <title>W20 bidir_PAD[14]: U1.20 to L20, Au 20 um, STD20, seq 20, tier 1</title>
+    </line>
+    <line x1="8408" y1="7871.5" x2="10600" y2="9100" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W21" wb:from="U1.21" wb:to="L21" wb:profile="STD20" wb:seq="21" wb:tier="1" wb:net="bidir_PAD[15]">
+      <title>W21 bidir_PAD[15]: U1.21 to L21, Au 20 um, STD20, seq 21, tier 1</title>
+    </line>
+    <line x1="8408" y1="7660.5" x2="10600" y2="8700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W22" wb:from="U1.22" wb:to="L22" wb:profile="STD20" wb:seq="22" wb:tier="1" wb:net="bidir_PAD[16]">
+      <title>W22 bidir_PAD[16]: U1.22 to L22, Au 20 um, STD20, seq 22, tier 1</title>
+    </line>
+    <line x1="8408" y1="7449.5" x2="10600" y2="8300" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W23" wb:from="U1.23" wb:to="L23" wb:profile="STD20" wb:seq="23" wb:tier="1" wb:net="bidir_PAD[17]">
+      <title>W23 bidir_PAD[17]: U1.23 to L23, Au 20 um, STD20, seq 23, tier 1</title>
+    </line>
+    <line x1="8408" y1="7238.5" x2="10600" y2="7900" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W24" wb:from="U1.24" wb:to="L24" wb:profile="STD20" wb:seq="24" wb:tier="1" wb:net="bidir_PAD[18]">
+      <title>W24 bidir_PAD[18]: U1.24 to L24, Au 20 um, STD20, seq 24, tier 1</title>
+    </line>
+    <line x1="8408" y1="7027.5" x2="10600" y2="7500" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W25" wb:from="U1.25" wb:to="L25" wb:profile="STD20" wb:seq="25" wb:tier="1" wb:net="bidir_PAD[19]">
+      <title>W25 bidir_PAD[19]: U1.25 to L25, Au 20 um, STD20, seq 25, tier 1</title>
+    </line>
+    <line x1="8408" y1="6816.5" x2="10600" y2="7100" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W26" wb:from="U1.26" wb:to="L26" wb:profile="PWR20" wb:seq="26" wb:tier="1" wb:net="VDD">
+      <title>W26 VDD: U1.26 to L26, Au 20 um, PWR20, seq 26, tier 1</title>
+    </line>
+    <line x1="8408" y1="6605.5" x2="10600" y2="6700" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W27" wb:from="U1.27" wb:to="L27" wb:profile="PWR20" wb:seq="27" wb:tier="1" wb:net="VSS">
+      <title>W27 VSS: U1.27 to L27, Au 20 um, PWR20, seq 27, tier 1</title>
+    </line>
+    <line x1="8408" y1="6394.5" x2="10600" y2="6300" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W28" wb:from="U1.28" wb:to="L28" wb:profile="STD20" wb:seq="28" wb:tier="1" wb:net="bidir_PAD[20]">
+      <title>W28 bidir_PAD[20]: U1.28 to L28, Au 20 um, STD20, seq 28, tier 1</title>
+    </line>
+    <line x1="8408" y1="6183.5" x2="10600" y2="5900" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W29" wb:from="U1.29" wb:to="L29" wb:profile="STD20" wb:seq="29" wb:tier="1" wb:net="bidir_PAD[21]">
+      <title>W29 bidir_PAD[21]: U1.29 to L29, Au 20 um, STD20, seq 29, tier 1</title>
+    </line>
+    <line x1="8408" y1="5972.5" x2="10600" y2="5500" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W30" wb:from="U1.30" wb:to="L30" wb:profile="STD20" wb:seq="30" wb:tier="1" wb:net="bidir_PAD[22]">
+      <title>W30 bidir_PAD[22]: U1.30 to L30, Au 20 um, STD20, seq 30, tier 1</title>
+    </line>
+    <line x1="8408" y1="5761.5" x2="10600" y2="5100" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W31" wb:from="U1.31" wb:to="L31" wb:profile="STD20" wb:seq="31" wb:tier="1" wb:net="bidir_PAD[23]">
+      <title>W31 bidir_PAD[23]: U1.31 to L31, Au 20 um, STD20, seq 31, tier 1</title>
+    </line>
+    <line x1="8408" y1="5550.5" x2="10600" y2="4700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W32" wb:from="U1.32" wb:to="L32" wb:profile="STD20" wb:seq="32" wb:tier="1" wb:net="bidir_PAD[24]">
+      <title>W32 bidir_PAD[24]: U1.32 to L32, Au 20 um, STD20, seq 32, tier 1</title>
+    </line>
+    <line x1="8408" y1="5339.5" x2="10600" y2="4300" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W33" wb:from="U1.33" wb:to="L33" wb:profile="STD20" wb:seq="33" wb:tier="1" wb:net="bidir_PAD[25]">
+      <title>W33 bidir_PAD[25]: U1.33 to L33, Au 20 um, STD20, seq 33, tier 1</title>
+    </line>
+    <line x1="8408" y1="5128.5" x2="10600" y2="3900" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W34" wb:from="U1.34" wb:to="L34" wb:profile="PWR20" wb:seq="34" wb:tier="1" wb:net="VSS">
+      <title>W34 VSS: U1.34 to L34, Au 20 um, PWR20, seq 34, tier 1</title>
+    </line>
+    <line x1="8408" y1="4917.5" x2="10600" y2="3500" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W35" wb:from="U1.35" wb:to="L35" wb:profile="PWR20" wb:seq="35" wb:tier="1" wb:net="VDD">
+      <title>W35 VDD: U1.35 to L35, Au 20 um, PWR20, seq 35, tier 1</title>
+    </line>
+    <line x1="8408" y1="4706.5" x2="10600" y2="3100" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W36" wb:from="U1.36" wb:to="L36" wb:profile="PWR20" wb:seq="36" wb:tier="1" wb:net="VSS">
+      <title>W36 VSS: U1.36 to L36, Au 20 um, PWR20, seq 36, tier 1</title>
+    </line>
+    <line x1="8408" y1="4495.5" x2="10600" y2="2700" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W37" wb:from="U1.37" wb:to="L37" wb:profile="PWR20" wb:seq="37" wb:tier="1" wb:net="VDD">
+      <title>W37 VDD: U1.37 to L37, Au 20 um, PWR20, seq 37, tier 1</title>
+    </line>
+    <line x1="7940" y1="3997" x2="9700" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W38" wb:from="U1.38" wb:to="L38" wb:profile="STD20" wb:seq="38" wb:tier="1" wb:net="bidir_PAD[26]">
+      <title>W38 bidir_PAD[26]: U1.38 to L38, Au 20 um, STD20, seq 38, tier 1</title>
+    </line>
+    <line x1="7760" y1="3997" x2="9300" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W39" wb:from="U1.39" wb:to="L39" wb:profile="STD20" wb:seq="39" wb:tier="1" wb:net="bidir_PAD[27]">
+      <title>W39 bidir_PAD[27]: U1.39 to L39, Au 20 um, STD20, seq 39, tier 1</title>
+    </line>
+    <line x1="7580" y1="3997" x2="8900" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W40" wb:from="U1.40" wb:to="L40" wb:profile="STD20" wb:seq="40" wb:tier="1" wb:net="bidir_PAD[28]">
+      <title>W40 bidir_PAD[28]: U1.40 to L40, Au 20 um, STD20, seq 40, tier 1</title>
+    </line>
+    <line x1="7400" y1="3997" x2="8500" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W41" wb:from="U1.41" wb:to="L41" wb:profile="STD20" wb:seq="41" wb:tier="1" wb:net="bidir_PAD[29]">
+      <title>W41 bidir_PAD[29]: U1.41 to L41, Au 20 um, STD20, seq 41, tier 1</title>
+    </line>
+    <line x1="7220" y1="3997" x2="8100" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W42" wb:from="U1.42" wb:to="L42" wb:profile="STD20" wb:seq="42" wb:tier="1" wb:net="bidir_PAD[30]">
+      <title>W42 bidir_PAD[30]: U1.42 to L42, Au 20 um, STD20, seq 42, tier 1</title>
+    </line>
+    <line x1="7040" y1="3997" x2="7700" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W43" wb:from="U1.43" wb:to="L43" wb:profile="STD20" wb:seq="43" wb:tier="1" wb:net="bidir_PAD[31]">
+      <title>W43 bidir_PAD[31]: U1.43 to L43, Au 20 um, STD20, seq 43, tier 1</title>
+    </line>
+    <line x1="6860" y1="3997" x2="7300" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W44" wb:from="U1.44" wb:to="L44" wb:profile="STD20" wb:seq="44" wb:tier="1" wb:net="bidir_PAD[32]">
+      <title>W44 bidir_PAD[32]: U1.44 to L44, Au 20 um, STD20, seq 44, tier 1</title>
+    </line>
+    <line x1="6680" y1="3997" x2="6900" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W45" wb:from="U1.45" wb:to="L45" wb:profile="STD20" wb:seq="45" wb:tier="1" wb:net="bidir_PAD[33]">
+      <title>W45 bidir_PAD[33]: U1.45 to L45, Au 20 um, STD20, seq 45, tier 1</title>
+    </line>
+    <line x1="6500" y1="3997" x2="6500" y2="2000" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W46" wb:from="U1.46" wb:to="L46" wb:profile="PWR20" wb:seq="46" wb:tier="1" wb:net="VSS">
+      <title>W46 VSS: U1.46 to L46, Au 20 um, PWR20, seq 46, tier 1</title>
+    </line>
+    <line x1="6320" y1="3997" x2="6100" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W47" wb:from="U1.47" wb:to="L47" wb:profile="STD20" wb:seq="47" wb:tier="1" wb:net="bidir_PAD[34]">
+      <title>W47 bidir_PAD[34]: U1.47 to L47, Au 20 um, STD20, seq 47, tier 1</title>
+    </line>
+    <line x1="6140" y1="3997" x2="5700" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W48" wb:from="U1.48" wb:to="L48" wb:profile="STD20" wb:seq="48" wb:tier="1" wb:net="bidir_PAD[35]">
+      <title>W48 bidir_PAD[35]: U1.48 to L48, Au 20 um, STD20, seq 48, tier 1</title>
+    </line>
+    <line x1="5960" y1="3997" x2="5300" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W49" wb:from="U1.49" wb:to="L49" wb:profile="STD20" wb:seq="49" wb:tier="1" wb:net="bidir_PAD[36]">
+      <title>W49 bidir_PAD[36]: U1.49 to L49, Au 20 um, STD20, seq 49, tier 1</title>
+    </line>
+    <line x1="5780" y1="3997" x2="4900" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W50" wb:from="U1.50" wb:to="L50" wb:profile="STD20" wb:seq="50" wb:tier="1" wb:net="bidir_PAD[37]">
+      <title>W50 bidir_PAD[37]: U1.50 to L50, Au 20 um, STD20, seq 50, tier 1</title>
+    </line>
+    <line x1="5600" y1="3997" x2="4500" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W51" wb:from="U1.51" wb:to="L51" wb:profile="STD20" wb:seq="51" wb:tier="1" wb:net="bidir_PAD[38]">
+      <title>W51 bidir_PAD[38]: U1.51 to L51, Au 20 um, STD20, seq 51, tier 1</title>
+    </line>
+    <line x1="5420" y1="3997" x2="4100" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W52" wb:from="U1.52" wb:to="L52" wb:profile="STD20" wb:seq="52" wb:tier="1" wb:net="bidir_PAD[39]">
+      <title>W52 bidir_PAD[39]: U1.52 to L52, Au 20 um, STD20, seq 52, tier 1</title>
+    </line>
+    <line x1="5240" y1="3997" x2="3700" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W53" wb:from="U1.53" wb:to="L53" wb:profile="STD20" wb:seq="53" wb:tier="1" wb:net="analog_PAD[0]">
+      <title>W53 analog_PAD[0]: U1.53 to L53, Au 20 um, STD20, seq 53, tier 1</title>
+    </line>
+    <line x1="5060" y1="3997" x2="3300" y2="2000" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W54" wb:from="U1.54" wb:to="L54" wb:profile="STD20" wb:seq="54" wb:tier="1" wb:net="analog_PAD[1]">
+      <title>W54 analog_PAD[1]: U1.54 to L54, Au 20 um, STD20, seq 54, tier 1</title>
+    </line>
+    <line x1="4592" y1="4495.5" x2="2400" y2="2700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W55" wb:from="U1.55" wb:to="L55" wb:profile="STD20" wb:seq="55" wb:tier="1" wb:net="input_PAD[0]">
+      <title>W55 input_PAD[0]: U1.55 to L55, Au 20 um, STD20, seq 55, tier 1</title>
+    </line>
+    <line x1="4592" y1="4706.5" x2="2400" y2="3100" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W56" wb:from="U1.56" wb:to="L56" wb:profile="STD20" wb:seq="56" wb:tier="1" wb:net="input_PAD[1]">
+      <title>W56 input_PAD[1]: U1.56 to L56, Au 20 um, STD20, seq 56, tier 1</title>
+    </line>
+    <line x1="4592" y1="4917.5" x2="2400" y2="3500" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W57" wb:from="U1.57" wb:to="L57" wb:profile="PWR20" wb:seq="57" wb:tier="1" wb:net="VSS">
+      <title>W57 VSS: U1.57 to L57, Au 20 um, PWR20, seq 57, tier 1</title>
+    </line>
+    <line x1="4592" y1="5128.5" x2="2400" y2="3900" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W58" wb:from="U1.58" wb:to="L58" wb:profile="PWR20" wb:seq="58" wb:tier="1" wb:net="VDD">
+      <title>W58 VDD: U1.58 to L58, Au 20 um, PWR20, seq 58, tier 1</title>
+    </line>
+    <line x1="4592" y1="5339.5" x2="2400" y2="4300" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W59" wb:from="U1.59" wb:to="L59" wb:profile="STD20" wb:seq="59" wb:tier="1" wb:net="input_PAD[2]">
+      <title>W59 input_PAD[2]: U1.59 to L59, Au 20 um, STD20, seq 59, tier 1</title>
+    </line>
+    <line x1="4592" y1="5550.5" x2="2400" y2="4700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W60" wb:from="U1.60" wb:to="L60" wb:profile="STD20" wb:seq="60" wb:tier="1" wb:net="input_PAD[3]">
+      <title>W60 input_PAD[3]: U1.60 to L60, Au 20 um, STD20, seq 60, tier 1</title>
+    </line>
+    <line x1="4592" y1="5761.5" x2="2400" y2="5100" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W61" wb:from="U1.61" wb:to="L61" wb:profile="STD20" wb:seq="61" wb:tier="1" wb:net="input_PAD[4]">
+      <title>W61 input_PAD[4]: U1.61 to L61, Au 20 um, STD20, seq 61, tier 1</title>
+    </line>
+    <line x1="4592" y1="5972.5" x2="2400" y2="5500" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W62" wb:from="U1.62" wb:to="L62" wb:profile="STD20" wb:seq="62" wb:tier="1" wb:net="input_PAD[5]">
+      <title>W62 input_PAD[5]: U1.62 to L62, Au 20 um, STD20, seq 62, tier 1</title>
+    </line>
+    <line x1="4592" y1="6183.5" x2="2400" y2="5900" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W63" wb:from="U1.63" wb:to="L63" wb:profile="PWR20" wb:seq="63" wb:tier="1" wb:net="VSS">
+      <title>W63 VSS: U1.63 to L63, Au 20 um, PWR20, seq 63, tier 1</title>
+    </line>
+    <line x1="4592" y1="6394.5" x2="2400" y2="6300" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W64" wb:from="U1.64" wb:to="L64" wb:profile="PWR20" wb:seq="64" wb:tier="1" wb:net="VDD">
+      <title>W64 VDD: U1.64 to L64, Au 20 um, PWR20, seq 64, tier 1</title>
+    </line>
+    <line x1="4592" y1="6605.5" x2="2400" y2="6700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W65" wb:from="U1.65" wb:to="L65" wb:profile="STD20" wb:seq="65" wb:tier="1" wb:net="input_PAD[6]">
+      <title>W65 input_PAD[6]: U1.65 to L65, Au 20 um, STD20, seq 65, tier 1</title>
+    </line>
+    <line x1="4592" y1="6816.5" x2="2400" y2="7100" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W66" wb:from="U1.66" wb:to="L66" wb:profile="STD20" wb:seq="66" wb:tier="1" wb:net="input_PAD[7]">
+      <title>W66 input_PAD[7]: U1.66 to L66, Au 20 um, STD20, seq 66, tier 1</title>
+    </line>
+    <line x1="4592" y1="7027.5" x2="2400" y2="7500" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W67" wb:from="U1.67" wb:to="L67" wb:profile="STD20" wb:seq="67" wb:tier="1" wb:net="input_PAD[8]">
+      <title>W67 input_PAD[8]: U1.67 to L67, Au 20 um, STD20, seq 67, tier 1</title>
+    </line>
+    <line x1="4592" y1="7238.5" x2="2400" y2="7900" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W68" wb:from="U1.68" wb:to="L68" wb:profile="STD20" wb:seq="68" wb:tier="1" wb:net="input_PAD[9]">
+      <title>W68 input_PAD[9]: U1.68 to L68, Au 20 um, STD20, seq 68, tier 1</title>
+    </line>
+    <line x1="4592" y1="7449.5" x2="2400" y2="8300" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W69" wb:from="U1.69" wb:to="L69" wb:profile="STD20" wb:seq="69" wb:tier="1" wb:net="input_PAD[10]">
+      <title>W69 input_PAD[10]: U1.69 to L69, Au 20 um, STD20, seq 69, tier 1</title>
+    </line>
+    <line x1="4592" y1="7660.5" x2="2400" y2="8700" stroke-width="20" class="w sig" wb:kind="wire" wb:name="W70" wb:from="U1.70" wb:to="L70" wb:profile="STD20" wb:seq="70" wb:tier="1" wb:net="input_PAD[11]">
+      <title>W70 input_PAD[11]: U1.70 to L70, Au 20 um, STD20, seq 70, tier 1</title>
+    </line>
+    <line x1="4592" y1="7871.5" x2="2400" y2="9100" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W71" wb:from="U1.71" wb:to="L71" wb:profile="PWR20" wb:seq="71" wb:tier="1" wb:net="VSS">
+      <title>W71 VSS: U1.71 to L71, Au 20 um, PWR20, seq 71, tier 1</title>
+    </line>
+    <line x1="4592" y1="8082.5" x2="2400" y2="9500" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W72" wb:from="U1.72" wb:to="L72" wb:profile="PWR20" wb:seq="72" wb:tier="1" wb:net="VDD">
+      <title>W72 VDD: U1.72 to L72, Au 20 um, PWR20, seq 72, tier 1</title>
+    </line>
+    <line x1="4592" y1="8293.5" x2="2400" y2="9900" stroke-width="20" class="w gnd" wb:kind="wire" wb:name="W73" wb:from="U1.73" wb:to="L73" wb:profile="PWR20" wb:seq="73" wb:tier="1" wb:net="VSS">
+      <title>W73 VSS: U1.73 to L73, Au 20 um, PWR20, seq 73, tier 1</title>
+    </line>
+    <line x1="4592" y1="8504.5" x2="2400" y2="10300" stroke-width="20" class="w pwr" wb:kind="wire" wb:name="W74" wb:from="U1.74" wb:to="L74" wb:profile="PWR20" wb:seq="74" wb:tier="1" wb:net="VDD">
+      <title>W74 VDD: U1.74 to L74, Au 20 um, PWR20, seq 74, tier 1</title>
+    </line>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="bonds (derived)">
+    <circle cx="5060" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="5240" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="5420" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="5600" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="5780" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="5960" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="6140" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="6320" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="6500" cy="9003" r="26" fill="#2e7d32"/>
+    <circle cx="6680" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="6860" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7040" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7220" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7400" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7580" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7760" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="7940" cy="9003" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="8504.5" r="26" fill="#c0392b"/>
+    <circle cx="8408" cy="8293.5" r="26" fill="#2e7d32"/>
+    <circle cx="8408" cy="8082.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="7871.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="7660.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="7449.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="7238.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="7027.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="6816.5" r="26" fill="#c0392b"/>
+    <circle cx="8408" cy="6605.5" r="26" fill="#2e7d32"/>
+    <circle cx="8408" cy="6394.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="6183.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="5972.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="5761.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="5550.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="5339.5" r="26" fill="#b8860b"/>
+    <circle cx="8408" cy="5128.5" r="26" fill="#2e7d32"/>
+    <circle cx="8408" cy="4917.5" r="26" fill="#c0392b"/>
+    <circle cx="8408" cy="4706.5" r="26" fill="#2e7d32"/>
+    <circle cx="8408" cy="4495.5" r="26" fill="#c0392b"/>
+    <circle cx="7940" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="7760" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="7580" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="7400" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="7220" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="7040" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="6860" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="6680" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="6500" cy="3997" r="26" fill="#2e7d32"/>
+    <circle cx="6320" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="6140" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5960" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5780" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5600" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5420" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5240" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="5060" cy="3997" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="4495.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="4706.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="4917.5" r="26" fill="#2e7d32"/>
+    <circle cx="4592" cy="5128.5" r="26" fill="#c0392b"/>
+    <circle cx="4592" cy="5339.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="5550.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="5761.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="5972.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="6183.5" r="26" fill="#2e7d32"/>
+    <circle cx="4592" cy="6394.5" r="26" fill="#c0392b"/>
+    <circle cx="4592" cy="6605.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="6816.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="7027.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="7238.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="7449.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="7660.5" r="26" fill="#b8860b"/>
+    <circle cx="4592" cy="7871.5" r="26" fill="#2e7d32"/>
+    <circle cx="4592" cy="8082.5" r="26" fill="#c0392b"/>
+    <circle cx="4592" cy="8293.5" r="26" fill="#2e7d32"/>
+    <circle cx="4592" cy="8504.5" r="26" fill="#c0392b"/>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="labels (derived)">
+    <text x="3300" y="11222" text-anchor="middle" class="lab">clk_PAD</text>
+    <text x="3700" y="11222" text-anchor="middle" class="lab">rst_n_PAD</text>
+    <text x="4100" y="11222" text-anchor="middle" class="lab">bidir_PAD[0]</text>
+    <text x="4500" y="11222" text-anchor="middle" class="lab">bidir_PAD[1]</text>
+    <text x="4900" y="11222" text-anchor="middle" class="lab">bidir_PAD[2]</text>
+    <text x="5300" y="11222" text-anchor="middle" class="lab">bidir_PAD[3]</text>
+    <text x="5700" y="11222" text-anchor="middle" class="lab">bidir_PAD[4]</text>
+    <text x="6100" y="11222" text-anchor="middle" class="lab">bidir_PAD[5]</text>
+    <text x="6500" y="11222" text-anchor="middle" class="lab">VSS</text>
+    <text x="6900" y="11222" text-anchor="middle" class="lab">bidir_PAD[6]</text>
+    <text x="7300" y="11222" text-anchor="middle" class="lab">bidir_PAD[7]</text>
+    <text x="7700" y="11222" text-anchor="middle" class="lab">bidir_PAD[8]</text>
+    <text x="8100" y="11222" text-anchor="middle" class="lab">bidir_PAD[9]</text>
+    <text x="8500" y="11222" text-anchor="middle" class="lab">bidir_PAD[10]</text>
+    <text x="8900" y="11222" text-anchor="middle" class="lab">bidir_PAD[11]</text>
+    <text x="9300" y="11222" text-anchor="middle" class="lab">bidir_PAD[12]</text>
+    <text x="9700" y="11222" text-anchor="middle" class="lab">bidir_PAD[13]</text>
+    <text x="10800" y="10322" text-anchor="middle" class="lab">VDD</text>
+    <text x="10800" y="9922" text-anchor="middle" class="lab">VSS</text>
+    <text x="10800" y="9522" text-anchor="middle" class="lab">bidir_PAD[14]</text>
+    <text x="10800" y="9122" text-anchor="middle" class="lab">bidir_PAD[15]</text>
+    <text x="10800" y="8722" text-anchor="middle" class="lab">bidir_PAD[16]</text>
+    <text x="10800" y="8322" text-anchor="middle" class="lab">bidir_PAD[17]</text>
+    <text x="10800" y="7922" text-anchor="middle" class="lab">bidir_PAD[18]</text>
+    <text x="10800" y="7522" text-anchor="middle" class="lab">bidir_PAD[19]</text>
+    <text x="10800" y="7122" text-anchor="middle" class="lab">VDD</text>
+    <text x="10800" y="6722" text-anchor="middle" class="lab">VSS</text>
+    <text x="10800" y="6322" text-anchor="middle" class="lab">bidir_PAD[20]</text>
+    <text x="10800" y="5922" text-anchor="middle" class="lab">bidir_PAD[21]</text>
+    <text x="10800" y="5522" text-anchor="middle" class="lab">bidir_PAD[22]</text>
+    <text x="10800" y="5122" text-anchor="middle" class="lab">bidir_PAD[23]</text>
+    <text x="10800" y="4722" text-anchor="middle" class="lab">bidir_PAD[24]</text>
+    <text x="10800" y="4322" text-anchor="middle" class="lab">bidir_PAD[25]</text>
+    <text x="10800" y="3922" text-anchor="middle" class="lab">VSS</text>
+    <text x="10800" y="3522" text-anchor="middle" class="lab">VDD</text>
+    <text x="10800" y="3122" text-anchor="middle" class="lab">VSS</text>
+    <text x="10800" y="2722" text-anchor="middle" class="lab">VDD</text>
+    <text x="9700" y="1822" text-anchor="middle" class="lab">bidir_PAD[26]</text>
+    <text x="9300" y="1822" text-anchor="middle" class="lab">bidir_PAD[27]</text>
+    <text x="8900" y="1822" text-anchor="middle" class="lab">bidir_PAD[28]</text>
+    <text x="8500" y="1822" text-anchor="middle" class="lab">bidir_PAD[29]</text>
+    <text x="8100" y="1822" text-anchor="middle" class="lab">bidir_PAD[30]</text>
+    <text x="7700" y="1822" text-anchor="middle" class="lab">bidir_PAD[31]</text>
+    <text x="7300" y="1822" text-anchor="middle" class="lab">bidir_PAD[32]</text>
+    <text x="6900" y="1822" text-anchor="middle" class="lab">bidir_PAD[33]</text>
+    <text x="6500" y="1822" text-anchor="middle" class="lab">VSS</text>
+    <text x="6100" y="1822" text-anchor="middle" class="lab">bidir_PAD[34]</text>
+    <text x="5700" y="1822" text-anchor="middle" class="lab">bidir_PAD[35]</text>
+    <text x="5300" y="1822" text-anchor="middle" class="lab">bidir_PAD[36]</text>
+    <text x="4900" y="1822" text-anchor="middle" class="lab">bidir_PAD[37]</text>
+    <text x="4500" y="1822" text-anchor="middle" class="lab">bidir_PAD[38]</text>
+    <text x="4100" y="1822" text-anchor="middle" class="lab">bidir_PAD[39]</text>
+    <text x="3700" y="1822" text-anchor="middle" class="lab">analog_PAD[0]</text>
+    <text x="3300" y="1822" text-anchor="middle" class="lab">analog_PAD[1]</text>
+    <text x="2200" y="2722" text-anchor="middle" class="lab">input_PAD[0]</text>
+    <text x="2200" y="3122" text-anchor="middle" class="lab">input_PAD[1]</text>
+    <text x="2200" y="3522" text-anchor="middle" class="lab">VSS</text>
+    <text x="2200" y="3922" text-anchor="middle" class="lab">VDD</text>
+    <text x="2200" y="4322" text-anchor="middle" class="lab">input_PAD[2]</text>
+    <text x="2200" y="4722" text-anchor="middle" class="lab">input_PAD[3]</text>
+    <text x="2200" y="5122" text-anchor="middle" class="lab">input_PAD[4]</text>
+    <text x="2200" y="5522" text-anchor="middle" class="lab">input_PAD[5]</text>
+    <text x="2200" y="5922" text-anchor="middle" class="lab">VSS</text>
+    <text x="2200" y="6322" text-anchor="middle" class="lab">VDD</text>
+    <text x="2200" y="6722" text-anchor="middle" class="lab">input_PAD[6]</text>
+    <text x="2200" y="7122" text-anchor="middle" class="lab">input_PAD[7]</text>
+    <text x="2200" y="7522" text-anchor="middle" class="lab">input_PAD[8]</text>
+    <text x="2200" y="7922" text-anchor="middle" class="lab">input_PAD[9]</text>
+    <text x="2200" y="8322" text-anchor="middle" class="lab">input_PAD[10]</text>
+    <text x="2200" y="8722" text-anchor="middle" class="lab">input_PAD[11]</text>
+    <text x="2200" y="9122" text-anchor="middle" class="lab">VSS</text>
+    <text x="2200" y="9522" text-anchor="middle" class="lab">VDD</text>
+    <text x="2200" y="9922" text-anchor="middle" class="lab">VSS</text>
+    <text x="2200" y="10322" text-anchor="middle" class="lab">VDD</text>
+  </g>
+  <g inkscape:groupmode="layer" inkscape:label="placement tolerance">
+    <circle cx="5060" cy="9003" r="25" class="zone"/>
+    <circle cx="5240" cy="9003" r="25" class="zone"/>
+    <circle cx="5420" cy="9003" r="25" class="zone"/>
+    <circle cx="5600" cy="9003" r="25" class="zone"/>
+    <circle cx="5780" cy="9003" r="25" class="zone"/>
+    <circle cx="5960" cy="9003" r="25" class="zone"/>
+    <circle cx="6140" cy="9003" r="25" class="zone"/>
+    <circle cx="6320" cy="9003" r="25" class="zone"/>
+    <circle cx="6500" cy="9003" r="25" class="zone"/>
+    <circle cx="6680" cy="9003" r="25" class="zone"/>
+    <circle cx="6860" cy="9003" r="25" class="zone"/>
+    <circle cx="7040" cy="9003" r="25" class="zone"/>
+    <circle cx="7220" cy="9003" r="25" class="zone"/>
+    <circle cx="7400" cy="9003" r="25" class="zone"/>
+    <circle cx="7580" cy="9003" r="25" class="zone"/>
+    <circle cx="7760" cy="9003" r="25" class="zone"/>
+    <circle cx="7940" cy="9003" r="25" class="zone"/>
+    <circle cx="8408" cy="8504.5" r="25" class="zone"/>
+    <circle cx="8408" cy="8293.5" r="25" class="zone"/>
+    <circle cx="8408" cy="8082.5" r="25" class="zone"/>
+    <circle cx="8408" cy="7871.5" r="25" class="zone"/>
+    <circle cx="8408" cy="7660.5" r="25" class="zone"/>
+    <circle cx="8408" cy="7449.5" r="25" class="zone"/>
+    <circle cx="8408" cy="7238.5" r="25" class="zone"/>
+    <circle cx="8408" cy="7027.5" r="25" class="zone"/>
+    <circle cx="8408" cy="6816.5" r="25" class="zone"/>
+    <circle cx="8408" cy="6605.5" r="25" class="zone"/>
+    <circle cx="8408" cy="6394.5" r="25" class="zone"/>
+    <circle cx="8408" cy="6183.5" r="25" class="zone"/>
+    <circle cx="8408" cy="5972.5" r="25" class="zone"/>
+    <circle cx="8408" cy="5761.5" r="25" class="zone"/>
+    <circle cx="8408" cy="5550.5" r="25" class="zone"/>
+    <circle cx="8408" cy="5339.5" r="25" class="zone"/>
+    <circle cx="8408" cy="5128.5" r="25" class="zone"/>
+    <circle cx="8408" cy="4917.5" r="25" class="zone"/>
+    <circle cx="8408" cy="4706.5" r="25" class="zone"/>
+    <circle cx="8408" cy="4495.5" r="25" class="zone"/>
+    <circle cx="7940" cy="3997" r="25" class="zone"/>
+    <circle cx="7760" cy="3997" r="25" class="zone"/>
+    <circle cx="7580" cy="3997" r="25" class="zone"/>
+    <circle cx="7400" cy="3997" r="25" class="zone"/>
+    <circle cx="7220" cy="3997" r="25" class="zone"/>
+    <circle cx="7040" cy="3997" r="25" class="zone"/>
+    <circle cx="6860" cy="3997" r="25" class="zone"/>
+    <circle cx="6680" cy="3997" r="25" class="zone"/>
+    <circle cx="6500" cy="3997" r="25" class="zone"/>
+    <circle cx="6320" cy="3997" r="25" class="zone"/>
+    <circle cx="6140" cy="3997" r="25" class="zone"/>
+    <circle cx="5960" cy="3997" r="25" class="zone"/>
+    <circle cx="5780" cy="3997" r="25" class="zone"/>
+    <circle cx="5600" cy="3997" r="25" class="zone"/>
+    <circle cx="5420" cy="3997" r="25" class="zone"/>
+    <circle cx="5240" cy="3997" r="25" class="zone"/>
+    <circle cx="5060" cy="3997" r="25" class="zone"/>
+    <circle cx="4592" cy="4495.5" r="25" class="zone"/>
+    <circle cx="4592" cy="4706.5" r="25" class="zone"/>
+    <circle cx="4592" cy="4917.5" r="25" class="zone"/>
+    <circle cx="4592" cy="5128.5" r="25" class="zone"/>
+    <circle cx="4592" cy="5339.5" r="25" class="zone"/>
+    <circle cx="4592" cy="5550.5" r="25" class="zone"/>
+    <circle cx="4592" cy="5761.5" r="25" class="zone"/>
+    <circle cx="4592" cy="5972.5" r="25" class="zone"/>
+    <circle cx="4592" cy="6183.5" r="25" class="zone"/>
+    <circle cx="4592" cy="6394.5" r="25" class="zone"/>
+    <circle cx="4592" cy="6605.5" r="25" class="zone"/>
+    <circle cx="4592" cy="6816.5" r="25" class="zone"/>
+    <circle cx="4592" cy="7027.5" r="25" class="zone"/>
+    <circle cx="4592" cy="7238.5" r="25" class="zone"/>
+    <circle cx="4592" cy="7449.5" r="25" class="zone"/>
+    <circle cx="4592" cy="7660.5" r="25" class="zone"/>
+    <circle cx="4592" cy="7871.5" r="25" class="zone"/>
+    <circle cx="4592" cy="8082.5" r="25" class="zone"/>
+    <circle cx="4592" cy="8293.5" r="25" class="zone"/>
+    <circle cx="4592" cy="8504.5" r="25" class="zone"/>
+    <g wb:kind="tolerance" wb:applies-to="U1" wb:char="position" wb:tol="50" wb:modifier="CZ" wb:datums="A B C">
+      <title>Position, diameter 50 um, combined zone (CZ), datums A | B | C: the centre of each of the 74 bonded pads of U1 lies in a 50 um circle around its nominal place, and the circles move together</title>
+      <rect x="398" y="970" width="1152" height="180" class="gdb"/>
+      <line x1="618" y1="970" x2="618" y2="1150" class="gd"/>
+      <line x1="1070" y1="970" x2="1070" y2="1150" class="gd"/>
+      <line x1="1230" y1="970" x2="1230" y2="1150" class="gd"/>
+      <line x1="1390" y1="970" x2="1390" y2="1150" class="gd"/>
+      <circle cx="508" cy="1060" r="50" class="gd"/>
+      <path d="M428 1060 H588 M508 980 V1140" class="gd"/>
+      <text x="844" y="1097" text-anchor="middle" class="t">⌀50 CZ</text>
+      <text x="1150" y="1097" text-anchor="middle" class="t">A</text>
+      <text x="1310" y="1097" text-anchor="middle" class="t">B</text>
+      <text x="1470" y="1097" text-anchor="middle" class="t">C</text>
+      <text x="398" y="930" class="t">74×</text>
+      <polyline points="1550,1060 1700,1060 4977.296,3924.708" class="gd"/>
+      <path d="M5030 3970.777 L4951.34 3939.208 L4988.195 3897.045 Z" fill="#222"/>
+    </g>
+    <path d="M1150 12160 L1150 12040 L1230 12100 Z" fill="#222"/>
+    <line x1="1230" y1="12100" x2="1310" y2="12100" class="gd"/>
+    <rect x="1310" y="12020" width="160" height="160" class="gdb"/>
+    <text x="1390" y="12137" text-anchor="middle" class="t">B</text>
+    <path d="M11850 840 L11850 960 L11770 900 Z" fill="#222"/>
+    <line x1="11770" y1="900" x2="11690" y2="900" class="gd"/>
+    <rect x="11530" y="820" width="160" height="160" class="gdb"/>
+    <text x="11610" y="937" text-anchor="middle" class="t">C</text>
+  </g>
+  <text x="0" y="13500" class="h">Section through die centre (true scale, z up)</text>
+  <g transform="translate(0 14500)" wb:kind="stack" inkscape:groupmode="layer" inkscape:label="stack">
+    <rect x="0" y="0" width="13000" height="400" style="fill:#eef3ea;stroke:#9aa;stroke-width:6" wb:kind="layer" wb:name="substrate" wb:role="substrate" wb:material="FR4/ENIG" wb:datum="A">
+      <title>substrate: FR4/ENIG, 400 um thick; its top face is datum A</title>
+    </rect>
+    <rect x="4514" y="-25" width="3972" height="25" style="fill:#888" wb:kind="layer" wb:name="attach" wb:role="attach" wb:material="Ag epoxy">
+      <title>attach: Ag epoxy, 25 um thick</title>
+    </rect>
+    <rect x="4534" y="-305" width="3932" height="280" style="fill:#c9ccd6;stroke:#667;stroke-width:6" wb:kind="layer" wb:name="U1" wb:role="die" wb:material="Si">
+      <title>U1: Si, 280 um thick</title>
+    </rect>
+    <rect x="900" y="-800" width="11200" height="800" style="fill:#7aa7c7;fill-opacity:.18;stroke:#7aa7c7;stroke-width:6;stroke-dasharray:40 30" wb:kind="layer" wb:name="glob" wb:role="mold" wb:material="epoxy">
+      <title>glob: epoxy, 800 um thick</title>
+    </rect>
+    <polyline points="8408,-305 8408,-525 8671.284,-555 9548.899,-525 10602.036,0" stroke-width="20" class="w gnd"/>
+    <polyline points="4592,-305 4592,-525 4328.716,-555 3451.101,-525 2397.964,0" stroke-width="20" class="w pwr"/>
+  </g>
+  <path d="M510 14500 L390 14500 L450 14420 Z" fill="#222"/>
+  <line x1="450" y1="14420" x2="450" y2="14340" class="gd"/>
+  <rect x="370" y="14180" width="160" height="160" class="gdb"/>
+  <text x="450" y="14297" text-anchor="middle" class="t">A</text>
+  <text x="6500" y="13800" text-anchor="middle" class="s">glob top envelope</text>
+  <text x="13500" y="-220" class="h">Loop profiles (drawn at reference span)</text>
+  <g transform="translate(13500 670)" wb:kind="profile" wb:name="STD20" wb:material="Au" wb:style="ball-wedge" wb:dir="forward" wb:moves="180/0 30/12% -20/35%" wb:interp="spline" wb:ref-span="1000" inkscape:groupmode="layer" inkscape:label="profile STD20">
+    <line x1="0" y1="0" x2="1000" y2="0" stroke="#bbb" stroke-width="6"/>
+    <polyline points="0,0 0,-180 120,-210 470,-190 1000,0" stroke-width="20" class="w sig">
+      <title>STD20 moves 180/0 30/12% -20/35%</title>
+    </polyline>
+  </g>
+  <text x="14750" y="390" class="t">STD20: Au 20 um, ball-wedge</text>
+  <text x="14750" y="540" class="s">forward, moves 180/0 30/12% -20/35%</text>
+  <text x="14750" y="650" class="s">control points shown at 1000 um span; spline between them</text>
+  <g transform="translate(13500 1350)" wb:kind="profile" wb:name="PWR20" wb:material="Au" wb:style="ball-wedge" wb:dir="forward" wb:moves="220/0 30/12% -30/40%" wb:interp="spline" wb:ref-span="1000" inkscape:groupmode="layer" inkscape:label="profile PWR20">
+    <line x1="0" y1="0" x2="1000" y2="0" stroke="#bbb" stroke-width="6"/>
+    <polyline points="0,0 0,-220 120,-250 520,-220 1000,0" stroke-width="20" class="w sig">
+      <title>PWR20 moves 220/0 30/12% -30/40%</title>
+    </polyline>
+  </g>
+  <text x="14750" y="1070" class="t">PWR20: Au 20 um, ball-wedge</text>
+  <text x="14750" y="1220" class="s">forward, moves 220/0 30/12% -30/40%</text>
+  <text x="14750" y="1330" class="s">control points shown at 1000 um span; spline between them</text>
+  <text x="13500" y="1730" class="h">Stack</text>
+  <text x="13500" y="1900" class="t">substrate: FR4/ENIG, 400 um, z -400 to 0</text>
+  <text x="13500" y="2040" class="t">attach: Ag epoxy, 25 um, z 0 to 25</text>
+  <text x="13500" y="2180" class="t">U1: Si, 280 um, z 25 to 305</text>
+  <text x="13500" y="2320" class="t">glob: epoxy, 800 um, z 0 to 800</text>
+  <text x="13500" y="2580" class="h">Key</text>
+  <line x1="13500" y1="2720" x2="13800" y2="2720" stroke-width="25" class="w sig"/>
+  <text x="13880" y="2750" class="t">Signal: STD20</text>
+  <line x1="13500" y1="2860" x2="13800" y2="2860" stroke-width="25" class="w pwr"/>
+  <text x="13880" y="2890" class="t">Supply: PWR20</text>
+  <line x1="13500" y1="3000" x2="13800" y2="3000" stroke-width="25" class="w gnd"/>
+  <text x="13880" y="3030" class="t">Ground: PWR20</text>
+  <text x="13500" y="3230" class="s">Illustrative data only. Hover any wire, pad or layer for details.</text>
+  <text x="13500" y="3350" class="s">Made with wirebond.svg: github.com/anfroholic/wirebond.svg</text>
+  <text x="13500" y="3650" class="h">Die placement (proposed)</text>
+  <text x="13500" y="3880" class="t">One tolerance indicator, beside the die</text>
+  <text x="13500" y="4030" class="s">Position ⌀50 CZ | A | B | C, on its 74 bonded pads</text>
+  <text x="13500" y="4150" class="s">Data: wb:kind="tolerance" wb:char="position" wb:tol="50" wb:modifier="CZ" wb:datums="A B C"</text>
+  <text x="13500" y="4270" class="s">Orange circles, 50 um across: each bonded pad's centre stays in its own</text>
+  <text x="13500" y="4390" class="s">Datums: A top of substrate (section), B fiducial F1, C fiducial F2</text>
+  <text x="13500" y="4570" class="t">Checked at the edges of the zone</text>
+  <text x="13500" y="4720" class="s">Die moved 25 um eight ways, and turned 0.50 deg each way</text>
+  <text x="13500" y="4840" class="s">Worst die edge clearance 187 um (rule 40), wire gap 141 um (rule 60)</text>
+  <text x="13500" y="5020" class="t">Largest error the checks allow</text>
+  <text x="13500" y="5170" class="s">Bonder finds the die: 1452.5 um or 17.17 deg, then W01/W02: gap 60</text>
+  <text x="13500" y="5290" class="s">Bonder doesn't: 4.0 um, then W01: ball leaves its pad</text>
+</svg>

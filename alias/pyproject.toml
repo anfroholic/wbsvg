@@ -1,0 +1,41 @@
+# The wirebond package on PyPI: a placeholder that installs wbsvg, and nothing of its own.
+#
+# wbsvg already carries both names: `import wirebond` and the wirebond command come with it. This package is here so
+# that `pip install wirebond` works too, and so the name stays with this project. It changes only when wbsvg's
+# extras do; raise the version below when you upload it again.
+#
+#   pyproject-build --outdir dist              # from this folder: dist/wirebond-<version>.tar.gz and .whl
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wirebond"
+version = "0.2.0"
+description = "Another name for wbsvg: read, query and check .wb.svg wire bond diagrams"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Andrew Wingate" }]
+keywords = ["wire bonding", "wirebond", "wbsvg", "wb.svg", "svg"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = ["wbsvg>=0.2.0"]
+
+[project.optional-dependencies]
+dxf = ["wbsvg[dxf]"]
+
+[project.urls]
+Homepage = "https://github.com/anfroholic/wirebond.svg"
+Documentation = "https://github.com/anfroholic/wirebond.svg/tree/main/python"
+Package = "https://pypi.org/project/wbsvg/"
+
+[tool.hatch.build.targets.sdist]
+include = ["README.md", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+bypass-selection = true   # no code: everything comes from wbsvg
