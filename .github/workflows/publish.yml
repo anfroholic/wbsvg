@@ -1,0 +1,104 @@
+# Publish: build wbsvg and its other name, wirebond, test the wheel, and on a GitHub release upload both to PyPI.
+#
+# This file belongs at .github/workflows/publish.yml in the wbsvg repo (github.com/anfroholic/wbsvg).
+#
+# To release: raise __version__ in src/wbsvg/__init__.py, push, then publish a GitHub release whose tag is that version
+# (v0.3 or v0.3.0 for 0.3.0). To build and test without uploading: Actions tab > Publish > Run workflow.
+#
+# No password or API token is stored: PyPI trusts this workflow by name (trusted publishing). Set it up once, before
+# the first release, on pypi.org > Your account > Publishing > "Add a new pending publisher" (GitHub tab), one per
+# package. The environment names must match the ones below:
+#
+#   PyPI Project Name   Owner        Repository name   Workflow name   Environment name
+#   wbsvg               anfroholic   wbsvg             publish.yml     pypi
+#   wirebond            anfroholic   wbsvg             publish.yml     pypi-wirebond
+#
+# A pending publisher turns into the project itself on the first upload. After that, the publishers are under
+# Your projects > (project) > Manage > Publishing.
+
+name: Publish
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Build wbsvg and wirebond
+        run: |
+          python -m pip install build twine
+          python -m build --outdir dist .
+          python -m build --outdir dist alias
+          twine check --strict dist/*
+          ls -l dist
+
+      - name: Check the release tag is wbsvg's version
+        if: github.event_name == 'release'
+        shell: python
+        run: |
+          import glob, os, sys
+          from packaging.version import Version   # comes with build
+          tag = os.environ["GITHUB_REF_NAME"]
+          version = os.path.basename(glob.glob("dist/wbsvg-*.whl")[0]).split("-")[1]
+          if Version(tag.removeprefix("v")) != Version(version):
+              sys.exit(f"The release is tagged {tag}, but wbsvg's __version__ is {version}. "
+                       f"Raise __version__ in src/wbsvg/__init__.py, or tag the release v{version}.")
+          print(f"release {tag} is wbsvg {version}")
+
+      - name: Test the wheel, as installed
+        run: |
+          python -m pip install "$(ls dist/wbsvg-*.whl)[test]"
+          python -m pytest -q -p no:cacheprovider
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: dist
+          path: dist/
+
+  wbsvg:
+    needs: build
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/wbsvg/
+    permissions:
+      id-token: write   # trusted publishing: lets the job prove to PyPI which workflow it is
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - run: rm dist/wirebond-*
+      - uses: pypa/gh-action-pypi-publish@release/v1
+
+  wirebond:
+    needs: wbsvg   # after wbsvg, which it depends on
+    if: github.event_name == 'release'
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi-wirebond
+      url: https://pypi.org/project/wirebond/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: dist
+          path: dist/
+      - run: rm dist/wbsvg-*
+      - uses: pypa/gh-action-pypi-publish@release/v1
+        with:
+          skip-existing: true   # its version rises only when alias/ changes, so most releases skip it
