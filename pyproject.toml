@@ -1,0 +1,63 @@
+# The wbsvg package on PyPI. In the installed package, `import wbsvg` is the reader and `from wbsvg import drc` is the
+# design rule checker, placer and exporter.
+#
+# wirebond is another name for it, at every level: `import wirebond` is src/wirebond/, a thin alias for wbsvg; the
+# wirebond command runs the same main() as wbsvg; and `pip install wirebond` is the placeholder package in alias/,
+# which installs this one.
+#
+#   pip install -e ".[test]" && pytest         # from this folder: install it editable and run the tests
+#   pyproject-build --outdir dist              # pip install build: dist/wbsvg-<version>.tar.gz and .whl
+#
+# The version is __version__ in src/wbsvg/__init__.py.
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wbsvg"
+dynamic = ["version"]
+description = "Read, query and check .wb.svg wire bond diagrams: SVG pictures that are also the data"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Andrew Wingate" }]
+keywords = ["wire bonding", "wirebond", "wbsvg", "wb.svg", "svg", "chip-on-board", "bondlist", "kicad", "gds", "packaging"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Manufacturing",
+    "Intended Audience :: Science/Research",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dependencies = ["lxml"]   # for check(), place and export, through wbsvg.drc; reading needs only the standard library
+
+[project.optional-dependencies]
+dxf = ["ezdxf"]                     # wbsvg export: the 3D wires as DXF
+test = ["pytest", "ezdxf"]
+
+[project.scripts]
+wbsvg = "wbsvg:main"
+wirebond = "wbsvg:main"         # the same command, by its other name
+
+[project.urls]
+Homepage = "https://github.com/anfroholic/wirebond.svg"
+Documentation = "https://github.com/anfroholic/wirebond.svg/tree/main/python"
+Specification = "https://github.com/anfroholic/wirebond.svg/blob/main/SPEC.md"
+App = "https://anfroholic.github.io/wirebond.svg/app/"
+Issues = "https://github.com/anfroholic/wirebond.svg/issues"
+
+[tool.hatch.version]
+path = "src/wbsvg/__init__.py"
+
+[tool.hatch.build.targets.sdist]
+include = ["src", "tests", "README.md", "LICENSE", "pyproject.toml"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/wbsvg", "src/wirebond"]   # wirebond is the alias
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
