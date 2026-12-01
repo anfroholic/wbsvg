@@ -2,7 +2,8 @@
 #
 # wbsvg already carries both names: `import wirebond` and the wirebond command come with it. This package is here so
 # that `pip install wirebond` works too, and so the name stays with this project. It changes only when wbsvg's
-# extras do; raise the version below when you upload it again.
+# extras do. The release workflow uploads it with wbsvg, but only when the version below is new to PyPI, so raise it
+# when you change this file.
 #
 #   pyproject-build --outdir dist              # from this folder: dist/wirebond-<version>.tar.gz and .whl
 
@@ -12,7 +13,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "wirebond"
-version = "0.2.0"
+version = "0.3.0"
 description = "Another name for wbsvg: read, query and check .wb.svg wire bond diagrams"
 readme = "README.md"
 license = "MIT"
@@ -24,14 +25,15 @@ classifiers = [
     "Programming Language :: Python :: 3 :: Only",
     "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
 ]
-dependencies = ["wbsvg>=0.2.0"]
+dependencies = ["wbsvg>=0.3.0"]
 
 [project.optional-dependencies]
 dxf = ["wbsvg[dxf]"]
 
 [project.urls]
 Homepage = "https://github.com/anfroholic/wirebond.svg"
-Documentation = "https://github.com/anfroholic/wirebond.svg/tree/main/python"
+Documentation = "https://github.com/anfroholic/wbsvg#readme"
+Source = "https://github.com/anfroholic/wbsvg/tree/main/alias"
 Package = "https://pypi.org/project/wbsvg/"
 
 [tool.hatch.build.targets.sdist]

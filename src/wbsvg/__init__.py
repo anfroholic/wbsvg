@@ -52,7 +52,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field, fields, is_dataclass
 from typing import Any, Iterable
 
-__version__ = "0.2.0"
+__version__ = "0.3.0"
 __url__ = "https://github.com/anfroholic/wirebond.svg"   # wirebond.svg: the format, the spec and these tools
 __all__ = ["load", "loads", "Assembly", "Die", "Pad", "Land", "Wire", "Profile", "Layer", "Fiducial", "Part",
            "Tolerance", "Board", "Item", "Net", "Report", "Matrix", "WirebondError", "main"]

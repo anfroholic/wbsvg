@@ -7,7 +7,7 @@ pip install wirebond            # the same as pip install wbsvg
 pip install "wirebond[dxf]"     # the same as pip install "wbsvg[dxf]"
 ```
 
-Either way you get both names. `import wbsvg` and `import wirebond` are the same package, and the `wbsvg` and `wirebond` commands are the same command. The docs are on [wbsvg's page](https://github.com/anfroholic/wirebond.svg/tree/main/python).
+Either way you get both names. `import wbsvg` and `import wirebond` are the same package, and the `wbsvg` and `wirebond` commands are the same command. The docs are on [wbsvg's page](https://github.com/anfroholic/wbsvg#readme).
 
 ---
 

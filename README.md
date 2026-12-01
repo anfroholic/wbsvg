@@ -246,20 +246,26 @@ The tests read the example files in `tests/data/`, which come from the wirebond.
 
 ## Releasing
 
-The version is `__version__` in `src/wbsvg/__init__.py`. Raise it, then:
+The version is `__version__` in `src/wbsvg/__init__.py`. To release:
+
+1. Raise `__version__` and push.
+2. On GitHub, publish a release whose tag is that version: `v0.3` or `v0.3.0` for `0.3.0`.
+
+Publishing the release runs [publish.yml](https://github.com/anfroholic/wbsvg/blob/main/.github/workflows/publish.yml). It builds wbsvg and the `wirebond` placeholder, tests the wheel, checks that the tag is `__version__`, and uploads both to PyPI. PyPI knows the workflow by name ([trusted publishing](https://docs.pypi.org/trusted-publishers/)), so no API token is stored anywhere. The one-time setup on pypi.org is at the top of that file. PyPI never takes the same version twice, even after a delete, so a bad release is fixed by raising the version again.
+
+To build and test without uploading, run the workflow from the Actions tab. Or here:
 
 ```sh
 pip install build twine
 pyproject-build --outdir dist      # dist/wbsvg-<version>.tar.gz and .whl
-twine check dist/*
-twine upload dist/*                # needs a PyPI account and an API token
+twine check --strict dist/*
 ```
 
-The `wirebond` placeholder in [alias/](alias/) needs uploading only the first time, to claim the name, and again only if wbsvg's extras change. Build and upload it the same way, from that folder.
+The `wirebond` placeholder in [alias/](https://github.com/anfroholic/wbsvg/tree/main/alias) goes up with a release only when its own version, in `alias/pyproject.toml`, is new to PyPI. Raise it when wbsvg's extras change.
 
 ## Licence
 
-MIT. See [LICENSE](https://github.com/anfroholic/wirebond.svg/blob/main/python/LICENSE).
+MIT. See [LICENSE](https://github.com/anfroholic/wbsvg/blob/main/LICENSE).
 
 ---
 

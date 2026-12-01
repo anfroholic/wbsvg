@@ -8,7 +8,8 @@
 #   pip install -e ".[test]" && pytest         # from this folder: install it editable and run the tests
 #   pyproject-build --outdir dist              # pip install build: dist/wbsvg-<version>.tar.gz and .whl
 #
-# The version is __version__ in src/wbsvg/__init__.py.
+# The version is __version__ in src/wbsvg/__init__.py. Publishing a GitHub release whose tag is that version uploads
+# this package and alias/ to PyPI: see .github/workflows/publish.yml.
 
 [build-system]
 requires = ["hatchling>=1.27"]
@@ -45,10 +46,11 @@ wirebond = "wbsvg:main"         # the same command, by its other name
 
 [project.urls]
 Homepage = "https://github.com/anfroholic/wirebond.svg"
-Documentation = "https://github.com/anfroholic/wirebond.svg/tree/main/python"
+Documentation = "https://github.com/anfroholic/wbsvg#readme"
+Source = "https://github.com/anfroholic/wbsvg"
 Specification = "https://github.com/anfroholic/wirebond.svg/blob/main/SPEC.md"
 App = "https://anfroholic.github.io/wirebond.svg/app/"
-Issues = "https://github.com/anfroholic/wirebond.svg/issues"
+Issues = "https://github.com/anfroholic/wbsvg/issues"
 
 [tool.hatch.version]
 path = "src/wbsvg/__init__.py"
